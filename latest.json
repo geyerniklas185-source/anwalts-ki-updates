@@ -1,0 +1,10 @@
+{
+  "version": "0.3.0",
+  "notes": "Automatische Update-Prüfung",
+  "pub_date": "2026-12-02",
+  "downloads": {
+    "android": "https://github.com/geyerniklas185-source/anwalts-ki-updates/raw/main/v0.3.0/Anwalts-KI_0.3.0_android.apk",
+    "windows": "https://github.com/geyerniklas185-source/anwalts-ki-updates/raw/main/v0.3.0/Anwalts-KI_0.3.0_x64-setup.exe",
+    "linux": "https://github.com/geyerniklas185-source/anwalts-ki-updates/raw/main/v0.3.0/Anwalts-KI_0.3.0_amd64.AppImage"
+  }
+}
